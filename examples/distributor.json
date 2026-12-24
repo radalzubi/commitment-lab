@@ -1,0 +1,16 @@
+{
+  "demand": 96,
+  "late": 0.30,
+  "risk": 0.50,
+  "alpha": 0.90,
+  "confirmation": 0.60,
+  "opening": 12,
+  "inbound": 48,
+  "pack": 12,
+  "max_regular": 16,
+  "max_rush": 4,
+  "regular_cost": 2.50,
+  "rush_cost": 4.25,
+  "shortage_cost": 9.00,
+  "surplus_cost": 0.80
+}

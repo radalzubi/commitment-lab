@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "commitment-lab"
+version = "0.1.0"
+description = "Audit purchasing decisions when shipment receipts arrive late"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "scipy>=1.11,<2"]
+
+[project.scripts]
+commitment-lab = "commitment_lab.__main__:main"
+
+[tool.setuptools]
+packages = ["commitment_lab"]

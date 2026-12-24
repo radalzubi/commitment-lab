@@ -1,0 +1,439 @@
+{
+  "inputs": {
+    "demand": 96,
+    "late": 0.3,
+    "risk": 0.5,
+    "alpha": 0.9,
+    "confirmation": 0.6,
+    "opening": 12,
+    "inbound": 48,
+    "pack": 12,
+    "max_regular": 16,
+    "max_rush": 4,
+    "regular_cost": 2.5,
+    "rush_cost": 4.25,
+    "shortage_cost": 9.0,
+    "surplus_cost": 0.8
+  },
+  "chosen": {
+    "cases": 7,
+    "mean": 256.659,
+    "tail": 345.29999999999995,
+    "score": 300.9795,
+    "outcomes": [
+      {
+        "leaf": {
+          "demand": 69,
+          "received": 48,
+          "confirmed": true,
+          "probability": 0.105
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 75,
+        "cost": 270.0
+      },
+      {
+        "leaf": {
+          "demand": 69,
+          "received": 48,
+          "confirmed": false,
+          "probability": 0.06999999999999999
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 75,
+        "cost": 270.0
+      },
+      {
+        "leaf": {
+          "demand": 69,
+          "received": 0,
+          "confirmed": false,
+          "probability": 0.075
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 27,
+        "cost": 231.6
+      },
+      {
+        "leaf": {
+          "demand": 96,
+          "received": 48,
+          "confirmed": true,
+          "probability": 0.21
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 48,
+        "cost": 248.4
+      },
+      {
+        "leaf": {
+          "demand": 96,
+          "received": 48,
+          "confirmed": false,
+          "probability": 0.13999999999999999
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 48,
+        "cost": 248.4
+      },
+      {
+        "leaf": {
+          "demand": 96,
+          "received": 0,
+          "confirmed": false,
+          "probability": 0.15
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 0,
+        "cost": 210.0
+      },
+      {
+        "leaf": {
+          "demand": 123,
+          "received": 48,
+          "confirmed": true,
+          "probability": 0.105
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 21,
+        "cost": 226.8
+      },
+      {
+        "leaf": {
+          "demand": 123,
+          "received": 48,
+          "confirmed": false,
+          "probability": 0.06999999999999999
+        },
+        "rush": 2,
+        "shortage": 0,
+        "surplus": 45,
+        "cost": 348.0
+      },
+      {
+        "leaf": {
+          "demand": 123,
+          "received": 0,
+          "confirmed": false,
+          "probability": 0.075
+        },
+        "rush": 2,
+        "shortage": 3,
+        "surplus": 0,
+        "cost": 339.0
+      }
+    ],
+    "oracle": false
+  },
+  "baseline": {
+    "cases": 5,
+    "mean": 233.26799999999997,
+    "tail": 387.3,
+    "score": 310.284,
+    "outcomes": [
+      {
+        "leaf": {
+          "demand": 69,
+          "received": 48,
+          "confirmed": true,
+          "probability": 0.105
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 51,
+        "cost": 190.8
+      },
+      {
+        "leaf": {
+          "demand": 69,
+          "received": 48,
+          "confirmed": false,
+          "probability": 0.06999999999999999
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 51,
+        "cost": 190.8
+      },
+      {
+        "leaf": {
+          "demand": 69,
+          "received": 0,
+          "confirmed": false,
+          "probability": 0.075
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 3,
+        "cost": 152.4
+      },
+      {
+        "leaf": {
+          "demand": 96,
+          "received": 48,
+          "confirmed": true,
+          "probability": 0.21
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 24,
+        "cost": 169.2
+      },
+      {
+        "leaf": {
+          "demand": 96,
+          "received": 48,
+          "confirmed": false,
+          "probability": 0.13999999999999999
+        },
+        "rush": 2,
+        "shortage": 0,
+        "surplus": 48,
+        "cost": 290.4
+      },
+      {
+        "leaf": {
+          "demand": 96,
+          "received": 0,
+          "confirmed": false,
+          "probability": 0.15
+        },
+        "rush": 2,
+        "shortage": 0,
+        "surplus": 0,
+        "cost": 252.0
+      },
+      {
+        "leaf": {
+          "demand": 123,
+          "received": 48,
+          "confirmed": true,
+          "probability": 0.105
+        },
+        "rush": 0,
+        "shortage": 3,
+        "surplus": 0,
+        "cost": 177.0
+      },
+      {
+        "leaf": {
+          "demand": 123,
+          "received": 48,
+          "confirmed": false,
+          "probability": 0.06999999999999999
+        },
+        "rush": 4,
+        "shortage": 0,
+        "surplus": 45,
+        "cost": 390.0
+      },
+      {
+        "leaf": {
+          "demand": 123,
+          "received": 0,
+          "confirmed": false,
+          "probability": 0.075
+        },
+        "rush": 4,
+        "shortage": 3,
+        "surplus": 0,
+        "cost": 381.0
+      }
+    ],
+    "oracle": false
+  },
+  "oracle": {
+    "cases": 6,
+    "mean": 222.20999999999998,
+    "tail": 327.75000000000006,
+    "score": 274.98,
+    "outcomes": [
+      {
+        "leaf": {
+          "demand": 69,
+          "received": 48,
+          "confirmed": true,
+          "probability": 0.105
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 63,
+        "cost": 230.4
+      },
+      {
+        "leaf": {
+          "demand": 69,
+          "received": 48,
+          "confirmed": false,
+          "probability": 0.06999999999999999
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 63,
+        "cost": 230.4
+      },
+      {
+        "leaf": {
+          "demand": 69,
+          "received": 0,
+          "confirmed": false,
+          "probability": 0.075
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 15,
+        "cost": 192.0
+      },
+      {
+        "leaf": {
+          "demand": 96,
+          "received": 48,
+          "confirmed": true,
+          "probability": 0.21
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 36,
+        "cost": 208.8
+      },
+      {
+        "leaf": {
+          "demand": 96,
+          "received": 48,
+          "confirmed": false,
+          "probability": 0.13999999999999999
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 36,
+        "cost": 208.8
+      },
+      {
+        "leaf": {
+          "demand": 96,
+          "received": 0,
+          "confirmed": false,
+          "probability": 0.15
+        },
+        "rush": 1,
+        "shortage": 0,
+        "surplus": 0,
+        "cost": 231.0
+      },
+      {
+        "leaf": {
+          "demand": 123,
+          "received": 48,
+          "confirmed": true,
+          "probability": 0.105
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 9,
+        "cost": 187.2
+      },
+      {
+        "leaf": {
+          "demand": 123,
+          "received": 48,
+          "confirmed": false,
+          "probability": 0.06999999999999999
+        },
+        "rush": 0,
+        "shortage": 0,
+        "surplus": 9,
+        "cost": 187.2
+      },
+      {
+        "leaf": {
+          "demand": 123,
+          "received": 0,
+          "confirmed": false,
+          "probability": 0.075
+        },
+        "rush": 3,
+        "shortage": 3,
+        "surplus": 0,
+        "cost": 360.0
+      }
+    ],
+    "oracle": true
+  },
+  "curve": [
+    [
+      0,
+      506.0400000000001
+    ],
+    [
+      1,
+      449.38200000000006
+    ],
+    [
+      2,
+      401.98500000000007
+    ],
+    [
+      3,
+      360.41700000000003
+    ],
+    [
+      4,
+      332.44499999999994
+    ],
+    [
+      5,
+      310.284
+    ],
+    [
+      6,
+      304.86
+    ],
+    [
+      7,
+      300.9795
+    ],
+    [
+      8,
+      305.88599999999997
+    ],
+    [
+      9,
+      333.7425
+    ],
+    [
+      10,
+      372.24
+    ],
+    [
+      11,
+      411.84
+    ],
+    [
+      12,
+      451.43999999999994
+    ],
+    [
+      13,
+      491.03999999999996
+    ],
+    [
+      14,
+      530.64
+    ],
+    [
+      15,
+      570.24
+    ],
+    [
+      16,
+      609.8399999999999
+    ]
+  ]
+}
